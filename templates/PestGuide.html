@@ -32,7 +32,8 @@
 		<tr>
 			<td>{{ g[1] }}</td>
 			<td> <a href="{{ url_for('guidedetail', animal_id=g[0]) }}"> <img src="../static/images/{{ g[2] }}"
-						width="200" height="200"></td>
+						width="200" height="200">
+			</td>
 		</tr>
 		{% endfor %}
 	</table>
